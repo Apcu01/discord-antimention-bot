@@ -1,0 +1,50 @@
+# https://minefox.net/discord
+
+enabled: true
+
+# Etiketlenmesi yasak olan rollerin ID'leri.
+# Bir kullanıcı bu rollerden birini VEYA bu role sahip bir üyeyi
+# etiketlerse mesajı silinir.
+protected_roles:
+  - "1307781478834503750"
+
+# Bu rollere sahip üyeler sistemden muaf tutulur (etiketleme yapabilirler).
+exempt_roles: []
+
+# Yönetici yetkisine sahip üyeleri yoksay
+ignore_admins: true
+
+# Korumalı rollere sahip üyelerin kendileri etiket atabilsin mi?
+ignore_protected_members: true
+
+# Bu kanallarda etiketleme tamamen serbesttir, sistem hiç çalışmaz.
+whitelist_channels:
+  - "1396868444795703347"
+
+# Bu kategorilerdeki TÜM kanallarda etiketleme serbesttir.
+whitelist_categories:
+  - "333333333333333333"
+
+# İlk ihlalde gönderilecek uyarı mesajı
+warning_message: "⚠️ Lütfen yetkilileri etiketlemekten kaçının! Tekrar etiketlerseniz işlem uygulanacaktır."
+
+# Uyarı mesajının kaç saniye sonra otomatik silineceği (0 = silme)
+warning_delete_after: 5
+
+# İhlalde mesaj silinsin mi?
+delete_message: true
+
+# Kaç ihlalden sonra timeout atılsın (1 = ilk ihlalde direkt timeout)
+strikes_before_timeout: 2
+
+# Timeout süresi (dakika)
+timeout_duration: 30
+
+# Timeout sebebi
+timeout_reason: "Korumalı rolü/üyeyi tekrar etiketleme (Anti-Mention Sistemi)"
+
+# Kullanıcı bu süre boyunca yeni ihlal yapmazsa uyarıları sıfırlanır. 0 = asla sıfırlanmaz.
+strike_reset_minutes: 60
+
+# İhlallerin loglanacağı kanal ID'si (boş = loglama kapalı)
+log_channel: "1499769595098169505"
